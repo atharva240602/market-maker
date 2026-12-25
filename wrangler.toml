@@ -1,0 +1,21 @@
+name = "twoway"
+main = "worker/src/index.ts"
+compatibility_date = "2025-07-01"
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "twoway"
+database_id = "1702dc4a-d9e8-4d54-80c2-cdf277a13ce0"
+migrations_dir = "worker/migrations"
+
+[triggers]
+crons = ["17 20 * * *"]
+
+[observability]
+enabled = true

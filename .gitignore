@@ -1,0 +1,8 @@
+node_modules/
+dist/
+engine/build*/
+shared/engine/twoway.js
+shared/engine/twoway.wasm
+.wrangler/
+.dev.vars
+*.log
